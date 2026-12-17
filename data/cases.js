@@ -11,6 +11,7 @@
 //  Всё в [квадратных скобках] — красные подсказки «заполнить».
 //  После правок: node build.js
 // ============================================================
+// ENGLISH: поле "en" внутри кейса заменяет русские тексты на английской версии (/en/). Пустое или отсутствующее поле берётся из русского.
 module.exports = [
   {
     "id": "smarthome",
@@ -94,7 +95,50 @@ module.exports = [
     "who": "",
     "hidden": false,
     "cover": "assets/img/attune-cover.webp",
-    "linkUrl": "https://www.figma.com/design/U0enPTsxCJ5CFfgVNOTfxi/%D0%A3%D0%BC%D0%BD%D1%8B%D0%B9-%D0%B4%D0%BE%D0%BC-%7C-%D0%91%D0%BE%D0%B3%D0%B0%D1%82%D1%8B%D1%80%D0%B5%D0%B2%D0%B0-%D0%90%D0%BD%D0%BD%D0%B0?node-id=0-1&t=4LXaIYm5Hj622p37-1"
+    "linkUrl": "https://www.figma.com/design/U0enPTsxCJ5CFfgVNOTfxi/%D0%A3%D0%BC%D0%BD%D1%8B%D0%B9-%D0%B4%D0%BE%D0%BC-%7C-%D0%91%D0%BE%D0%B3%D0%B0%D1%82%D1%8B%D1%80%D0%B5%D0%B2%D0%B0-%D0%90%D0%BD%D0%BD%D0%B0?node-id=0-1&t=4LXaIYm5Hj622p37-1",
+    "en": {
+      "sub": "A smart home app: UX research and UI design",
+      "client": "Personal side project",
+      "role": "Product designer",
+      "term": "3 weeks",
+      "link": "Project link: [Figma]",
+      "task": "Smart home apps are built around devices: to make the home adapt to the day, people have to hand-build “if this, then that” automations. I designed Attune for people who work and rest at home: the user picks what they are doing (work, rest, sleep), and light, temperature and sound switch on their own.",
+      "sol": "The idea: a scenario instead of a device. Presets run on a schedule, and a default preset covers the gaps between them. The home screen answers three questions: what is happening now, what comes next, and how to step in. “Away” mode pauses the schedule, and on return it turns on whichever preset should be active at that moment.",
+      "res": "Delivered: an onboarding prototype with device pairing, a home screen in five states, and preset setup that guards against schedule conflicts: 19 screens and states in total. The first version (a course assignment) mixed home control with health metrics; after an audit I removed health and streaks and rebuilt the product around automation.",
+      "ctx": "The project began as a course assignment: a good-looking interface with no product logic. An audit of the first version exposed the main problems: two domains were mixed (wellbeing and home control), the metrics didn’t affect any devices, and there was no onboarding or device-pairing flow. Constraint: preset parameters depend on which devices are connected (light, climate, sound).",
+      "steps": [
+        [
+          "Research",
+          "I ran a product audit of the first version and formulated the JTBD: when a new part of the day begins, the home switches to the right atmosphere by itself, and the person can easily step in. I compared this with Google Home and Yandex, where automations are built around devices and conditions."
+        ],
+        [
+          "Scenarios and structure",
+          "I built three scenarios: onboarding with device pairing, automation on the home screen, and preset setup. I mapped 19 screens and states, including “Away” and “Return”."
+        ],
+        [
+          "UI and design system",
+          "I built a component library: preset tabs, device and setting cards, buttons, alerts. Two accents (blue and lime) work as a language of states: blue for active, lime for the primary action."
+        ],
+        [
+          "Testing and iterations",
+          "After the review I removed health metrics and the streak, replaced them with focus stats and a schedule hint, and added a default preset, a “Don’t change” value, “Away” and “Return” states, and schedule-conflict protection."
+        ]
+      ],
+      "nums": [
+        [
+          "19",
+          "screens and states"
+        ],
+        [
+          "5",
+          "home screen states"
+        ],
+        [
+          "3",
+          "key scenarios"
+        ]
+      ]
+    }
   },
   {
     "id": "kinesiolab",
@@ -178,7 +222,54 @@ module.exports = [
     "who": "",
     "hidden": false,
     "cover": "assets/img/kinesiolab-cover.webp",
-    "linkUrl": "https://kinesiolab-school.ru/"
+    "linkUrl": "https://kinesiolab-school.ru/",
+    "en": {
+      "sub": "Website for a school of massage and applied kinesiology",
+      "role": "UX/UI designer",
+      "term": "8 weeks",
+      "tags": [
+        "Web design",
+        "Education",
+        "Front-end"
+      ],
+      "link": "Link to the site",
+      "task": "Create a website that lets prospective students explore the programmes on their own, assess the instructors’ qualifications and enrol in courses without a personal recommendation.",
+      "sol": "I designed an 8-page structure built around the enrolment decision path. I moved the founder’s expertise to the first screen, highlighted the nearest course and placed CTAs at the key stages of getting to know the school.",
+      "res": "The school got a full web presence and its own channel for attracting students. Visitors can now learn about the training, judge the instructors’ expertise and choose a suitable course without meeting anyone first.",
+      "ctx": "KinesioLab Medical is a medical education school that has operated since 2016 and trains specialists in kinesiology. Before the project, students were recruited mostly through recommendations, and the school had no website of its own. Prospective students couldn’t review the programmes, the format of study or the instructors’ qualifications in advance. The task was to turn the school’s expertise into a clear, accessible digital product.",
+      "steps": [
+        [
+          "Brief",
+          "I studied how the training works, the target audience and the barriers to enrolling. I defined what information was needed to build trust before the first contact."
+        ],
+        [
+          "Structure",
+          "I built an 8-page structure combining information about the school, instructors, programmes, reviews and training for out-of-town students. I cut the main navigation down to two items."
+        ],
+        [
+          "Design",
+          "I developed the visual system and interfaces. I moved the founder’s qualifications to the first screen, highlighted the nearest course in the catalogue and spread CTAs across the whole user path."
+        ],
+        [
+          "Launch",
+          "I prepared the layouts and UI system in Figma and handed the design to a developer. The layouts were accepted with content edits only."
+        ]
+      ],
+      "nums": [
+        [
+          "8",
+          "pages"
+        ],
+        [
+          "8",
+          "weeks of work"
+        ],
+        [
+          "0",
+          "developer revisions"
+        ]
+      ]
+    }
   },
   {
     "id": "animalposters",
@@ -363,6 +454,36 @@ module.exports = [
     "who": "",
     "hidden": false,
     "cover": "assets/img/startup-cover.webp",
-    "linkUrl": ""
+    "linkUrl": "",
+    "en": {
+      "sub": "Website for an IT startup",
+      "role": "UX/UI designer",
+      "term": "3 days",
+      "tags": [
+        "Web design",
+        "IT"
+      ],
+      "task": "Create a website for an IT studio that presents its custom development services, shows its portfolio and helps potential clients move from getting to know the team to sending a request.",
+      "sol": "I designed a dark landing page with expressive typography, an asymmetric presentation of services and a single accent colour for CTAs. I placed the contact form directly on the About page, shortening the path to getting in touch.",
+      "res": "ITerGTI got a full web presence with its services, portfolio and the ability to send a request right from the site. The design helps shape an impression of the studio’s expertise before the first contact with a potential client.",
+      "steps": [
+        [
+          "Brief",
+          "I studied the studio’s specifics, its services, target audience and the site’s goals. I defined which strengths and competencies had to be conveyed to a potential client to build trust before the first contact."
+        ],
+        [
+          "Structure",
+          "I analysed 6 competitors. I built the landing page around services, portfolio, team strengths and contact."
+        ],
+        [
+          "Design",
+          "I chose a dark visual concept with accent typography and orange for actions. I designed an asymmetric services block, project cards and 5 CTA touchpoints."
+        ],
+        [
+          "Launch",
+          "I placed the contact form directly on the About page, prepared the layouts in Figma and handed them over to development."
+        ]
+      ]
+    }
   }
 ];

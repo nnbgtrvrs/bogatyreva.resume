@@ -51,5 +51,37 @@ module.exports = {
     statement: 'Студентка из Перми. Проектирую интерфейсы от исследования и сценариев до передачи макетов разработчику.',
     bio: 'Умею сама собрать прототип или сайт во Framer и на JavaScript, поэтому говорю с разработчиками на одном языке.',
     skills: ['Figma', 'Прототипы', 'Дизайн-системы', 'Framer', 'JavaScript']
+  },
+
+  // ============================================================
+  //  АНГЛИЙСКАЯ ВЕРСИЯ: всё, что здесь указано, заменяет русский текст в /en/.
+  //  Чего здесь нет, берётся из русского блока выше (например, ссылки и фото).
+  // ============================================================
+  en: {
+    name: 'Anna Bogatyreva',
+    city: 'Perm',
+    title: 'Anna Bogatyreva — UX/UI designer',
+    description: 'UX/UI designer from Perm, Russia. I design interfaces around scenarios: research, prototypes, handoff to development.',
+    contactTitle: 'Let’s talk',
+    hero: {
+      title: 'UX/UI designer. I design interfaces around {{scenarios}}, ~~not screens~~',
+      primary: 'View projects',
+      secondary: 'Message on Telegram'
+    },
+    strip: {
+      label: 'What this looks like in practice',
+      steps: [
+        { title: 'Research', text: 'Compared the approach of Google Home and Yandex: their automation is built around devices', case: 'smarthome' },
+        { title: 'Scenarios', text: 'Reduced the product to three scenarios instead of a list of devices', case: 'smarthome' },
+        { title: 'States', text: 'A home screen in five states, including “Away” and “Return”', case: 'smarthome' },
+        { title: 'Handoff', text: 'Handed the layouts and UI system in Figma over to a developer', case: 'kinesiolab' }
+      ]
+    },
+    about: {
+      photoAlt: 'Anna Bogatyreva, UX/UI designer',
+      statement: 'A student from Perm. I design interfaces from research and scenarios to handing layouts over to a developer.',
+      bio: 'I can build a prototype or a site myself in Framer and JavaScript, so I speak the developers’ language.',
+      skills: ['Figma', 'Prototyping', 'Design systems', 'Framer', 'JavaScript']
+    }
   }
 };
