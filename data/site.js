@@ -10,7 +10,7 @@ module.exports = {
   // ID счётчика Яндекс.Метрики (цифры). Пусто = счётчик не подключается.
   metrikaId: '',
 
-  name: 'Привет! Меня зовут Анна Богатырёва \u{1F44B}',
+  name: 'Анна Богатырёва',
   city: 'Пермь',
   title: 'Анна Богатырёва — UX/UI-дизайнер',
   description: 'UX/UI-дизайнер из Перми. Проектирую интерфейсы вокруг сценариев: исследование, прототипы, передача в разработку.',
@@ -58,7 +58,7 @@ module.exports = {
   //  Чего здесь нет, берётся из русского блока выше (например, ссылки и фото).
   // ============================================================
   en: {
-    name: 'Hi! My name is Anna Bogatyreva \u{1F44B}',
+    name: 'Anna Bogatyreva',
     city: 'Perm',
     title: 'Anna Bogatyreva — UX/UI designer',
     description: 'UX/UI designer from Perm, Russia. I design interfaces around scenarios: research, prototypes, handoff to development.',
